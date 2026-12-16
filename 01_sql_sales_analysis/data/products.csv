@@ -1,0 +1,41 @@
+product_id,product_name,category,unit_price,unit_cost
+1,Electronics Item 1,Electronics,17288,14742
+2,Electronics Item 2,Electronics,10216,9094
+3,Electronics Item 3,Electronics,20584,18208
+4,Electronics Item 4,Electronics,18809,16699
+5,Electronics Item 5,Electronics,6564,5696
+6,Electronics Item 6,Electronics,4582,4151
+7,Electronics Item 7,Electronics,16230,14082
+8,Electronics Item 8,Electronics,22525,20293
+9,Fashion Item 1,Fashion,743,340
+10,Fashion Item 2,Fashion,878,535
+11,Fashion Item 3,Fashion,1303,708
+12,Fashion Item 4,Fashion,3136,1561
+13,Fashion Item 5,Fashion,2595,1595
+14,Fashion Item 6,Fashion,1508,835
+15,Fashion Item 7,Fashion,857,510
+16,Fashion Item 8,Fashion,1355,846
+17,Home & Kitchen Item 1,Home & Kitchen,3436,2365
+18,Home & Kitchen Item 2,Home & Kitchen,698,500
+19,Home & Kitchen Item 3,Home & Kitchen,4758,3248
+20,Home & Kitchen Item 4,Home & Kitchen,4945,3568
+21,Home & Kitchen Item 5,Home & Kitchen,4977,3726
+22,Home & Kitchen Item 6,Home & Kitchen,2356,1783
+23,Home & Kitchen Item 7,Home & Kitchen,2964,2160
+24,Home & Kitchen Item 8,Home & Kitchen,1673,1141
+25,Beauty Item 1,Beauty,573,312
+26,Beauty Item 2,Beauty,326,166
+27,Beauty Item 3,Beauty,559,294
+28,Beauty Item 4,Beauty,468,209
+29,Beauty Item 5,Beauty,1405,703
+30,Beauty Item 6,Beauty,1018,434
+31,Beauty Item 7,Beauty,1498,714
+32,Beauty Item 8,Beauty,1351,565
+33,Books Item 1,Books,743,597
+34,Books Item 2,Books,210,178
+35,Books Item 3,Books,507,405
+36,Books Item 4,Books,455,360
+37,Books Item 5,Books,564,432
+38,Books Item 6,Books,231,191
+39,Books Item 7,Books,744,569
+40,Books Item 8,Books,896,683
